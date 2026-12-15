@@ -1,0 +1,90 @@
+/*
+ * The chosen look, written by Tellop when the look-and-feel step was approved.
+ *
+ * This store app ships its own: a field register. Warm sand under paper
+ * sheets, dark olive-charcoal ink, terracotta for the one thing to press, one
+ * sky blue for a share that was taken, 10px corners and a hairline for a shadow.
+ *
+ * Whole-file: Tellop rewrites this file rather than editing parts of it, so
+ * anything added here is replaced the next time the look changes. Everything
+ * else reads these names - see app/globals.css.
+ *
+ * The app is light. The .dark set below is the same theme's dark half, kept
+ * for later: nothing here or in the app turns it on, and nothing should be
+ * added that does.
+ */
+
+:root {
+  color-scheme: light;
+  --background: #efe4cd;
+  --foreground: #2b2e22;
+  --card: #fbf6ea;
+  --card-foreground: #2b2e22;
+  --popover: #fdf9f0;
+  --popover-foreground: #2b2e22;
+  --primary: #a94a26;
+  --primary-foreground: #fffaf0;
+  --secondary: #e4d6b8;
+  --secondary-foreground: #2b2e22;
+  --muted: #e9dcc0;
+  --muted-foreground: #565948;
+  --accent: #ecd8c2;
+  --accent-foreground: #2b2e22;
+  --destructive: #9a1f33;
+  --destructive-foreground: #fffaf0;
+  --border: #d6c7a4;
+  --input: #8d7b52;
+  --ring: #2b2e22;
+  --chart-1: #a94a26;
+  --chart-2: #2478b0;
+  --chart-3: #66752f;
+  --chart-4: #8f6f1d;
+  --chart-5: #565948;
+  --sidebar: #e9dcc0;
+  --sidebar-foreground: #2b2e22;
+  --sidebar-primary: #a94a26;
+  --sidebar-primary-foreground: #fffaf0;
+  --sidebar-accent: #e4d6b8;
+  --sidebar-accent-foreground: #2b2e22;
+  --sidebar-border: #d6c7a4;
+  --sidebar-ring: #2b2e22;
+  --radius: 10px;
+  --shadow: 0 1px 0 rgba(43, 46, 34, 0.12);
+}
+
+.dark {
+  --background: #1b1d15;
+  --foreground: #efe4cd;
+  --card: #24271c;
+  --card-foreground: #efe4cd;
+  --popover: #2a2d21;
+  --popover-foreground: #efe4cd;
+  --primary: #e3936c;
+  --primary-foreground: #23120a;
+  --secondary: #34382a;
+  --secondary-foreground: #efe4cd;
+  --muted: #2d3024;
+  --muted-foreground: #b5ae97;
+  --accent: #3d3526;
+  --accent-foreground: #efe4cd;
+  --destructive: #f08379;
+  --destructive-foreground: #2a0d0b;
+  --border: #3e4232;
+  --input: #7b7f68;
+  --ring: #d8cfb8;
+  --chart-1: #e3936c;
+  --chart-2: #6fb6e4;
+  --chart-3: #a7b86a;
+  --chart-4: #d3b05c;
+  --chart-5: #b5ae97;
+  --sidebar: #24271c;
+  --sidebar-foreground: #efe4cd;
+  --sidebar-primary: #e3936c;
+  --sidebar-primary-foreground: #23120a;
+  --sidebar-accent: #34382a;
+  --sidebar-accent-foreground: #efe4cd;
+  --sidebar-border: #3e4232;
+  --sidebar-ring: #d8cfb8;
+  --radius: 10px;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
